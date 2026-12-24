@@ -1,8 +1,8 @@
-# OKLAB Color Picker for Krita
+# OKLAB Color Picker plugin for Krita
 
 <img src="1.webp" alt="OKLAB 拾色器插件预览" />
 
-> 专为数字绘画设计的 **OKLAB / OKLCH** 拾色器面板插件。  
+> 专为数字绘画设计的 **OKLAB / OKLCH** 拾色器插件。  
 > **OKLAB / OKLCH** color picker dock plugin designed specifically for digital painting in Krita.
 
 - **Author / 作者**：`@画画的小杰` · X: [@JaycoBob\_art](https://x.com/JaycoBob_art)

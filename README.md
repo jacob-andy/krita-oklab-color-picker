@@ -1,5 +1,5 @@
 # OKLAB Color Picker for Krita
-
+[images/1.webp]
 专为数字绘画设计的 **OKLAB / OKLCH** 拾色器面板插件。  
 **OKLAB / OKLCH** color picker dock plugin designed specifically for digital painting in Krita.
 
@@ -10,7 +10,7 @@
 ---
 
 ## 主要功能
-
+[images/2.webp]
 - **多模式拾色**：支持三角形、正方形、圆形拾色区以及 16 列传统色相调色盘一键切换，切换模式时自动同步当前颜色。
 - **配色辅助**：内置单色、互补色、类比色三种配色参考，并在前景色下方提供快捷配色色块（左键临时替换，右键直接应用）。
 - **明度 / 色度微调**：滑块实时显示明度与色度百分比，支持鼠标滚轮精细调节；点击百分比可打开对比编辑弹窗，直观查看修改前后的颜色变化。

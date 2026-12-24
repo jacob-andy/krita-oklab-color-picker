@@ -1,9 +1,9 @@
 # OKLAB Color Picker for Krita
 
-基于感知均匀 **OKLAB / OKLCH** 色彩空间的 Krita 专业拾色器面板插件。  
-Perceptually uniform **OKLAB / OKLCH** color picker dock plugin for Krita.
+专为数字绘画设计的 **OKLAB / OKLCH** 拾色器面板插件。  
+An **OKLAB / OKLCH** color picker dock plugin designed specifically for digital painting in Krita.
 
-- **Author / 作者**：`@画画的小杰` · X: [@JaycoBob\_art](https://x.com/JaycoBob_art)
+- **Author / 作者**：`@画画的小杰` · X: [@JaycoBob\_art](https://www.google.com/search?q=https%3A%2F%2Fx.com%2FJaycoBob_art)
 - **Compatibility / 适用版本**：Krita 6.0+（兼容 Krita 5.x）
 - **License / 协议**：[CC BY-NC-SA 4.0](https://www.google.com/search?q=https%3A%2F%2Fcreativecommons.org%2Flicenses%2Fby-nc-sa%2F4.0%2F)（免费分享，禁止商用 / Free for personal & non-commercial use）
 
@@ -11,15 +11,16 @@ Perceptually uniform **OKLAB / OKLCH** color picker dock plugin for Krita.
 
 ## 主要功能
 
-- **多模式拾色区**：支持三角形、正方形、圆形 OKHSL/OKHSV 明度色度区以及 16 列传统色相调色盘模式一键切换。
-- **配色辅助与迷你色块**：内置单色、互补色、类比色三种配色指示环；前景色下方提供靠右竖排的圆形配色色块（左键临时交换、右键直接应用）。
-- **精确 L / C 滑块与弹窗输入**：滑块实时显示 sRGB 亮度归一化百分比与色度峰值归一化百分比；点击左侧百分比区域可弹出旧/新双色块对比窗口，支持百分比与原始 L/C 数值双向同步输入和鼠标滚轮微调（色度自动锁定当前色域上限）。
-- **调色盘模式弹窗**：点击调色盘左侧百分比可弹窗直接调整 `0–100%` 色度（对应 sRGB 最大色度峰值 `0.3214`）。
-- **OKLCH / HEX 数值与历史色条**：左下角实时显示 4 位小数 `L`、色度 `C`、色相 `H`（左半区点击复制 OKLCH / `Ctrl+点击` 复制 HEX）；右上角 `#` 按钮打开色值输入弹窗（含 `150ms` 渐隐动画复制按钮）；底部 12 格色彩历史条支持一键清空重置。
-- **主题与多语言**：支持亮/暗主题与 9 种界面语言自动切换，内置中英双语 `Manual.html`。
+- **多模式拾色**：支持三角形、正方形、圆形拾色区以及 16 列传统色相调色盘一键切换，切换模式时自动同步当前颜色。
+- **配色辅助**：内置单色、互补色、类比色三种配色参考，并在前景色下方提供快捷配色色块（左键临时替换，右键直接应用）。
+- **明度 / 色度微调**：滑块实时显示明度与色度百分比，支持鼠标滚轮精细调节；点击百分比可打开对比编辑弹窗，直观查看修改前后的颜色变化。
+- **色值复制与输入**：界面实时显示 OKLCH 数值，点击即可复制（`Ctrl+点击` 复制 HEX）；点击右上角 `#` 按钮可打开色值输入窗口直接编辑或粘贴色值。
+- **历史色记录**：底部 12 格色彩历史条方便快速回选最近用过的颜色，并附带一键清空按钮。
+- **主题与多语言**：自动适配 Krita 亮/暗界面主题，支持以下 9 种语言自动切换：
+  - 简体中文、繁体中文、English、日本語、한국어、Español、Français、Deutsch、Português
 
 ### 安装方法
-1. 前往右侧 **Releases** 下载最新版的 `kritapykrita_oklab_color_picker.zip`。
+1. 前往右侧 **Releases** 下载最新版 `kritapykrita_oklab_color_picker.zip`。
 2. 打开 Krita → **工具 → 脚本 → 从文件导入 Python 插件** → 选择压缩包。
 3. 重启 Krita → **设置 → 配置 Krita → Python 插件管理器** 勾选启用，再次重启后在 **设置 → 面板** 中打开 **OKLAB 拾色器**。
 
@@ -27,12 +28,13 @@ Perceptually uniform **OKLAB / OKLCH** color picker dock plugin for Krita.
 
 ## Key Features
 
-- **Switchable Picker Modes**: Toggle between triangle, square, and circle OKLab/OKHSV value-chroma areas, plus a 16-column traditional-hue painter's palette mode.
-- **Color Harmony & Mini Swatches**: Monochromatic, complementary, and analogous ring markers with right-aligned vertical circular swatches below FG/BG (left-click to temporarily swap, right-click to apply directly).
-- **Precision L / C Sliders & Popup Editor**: Live normalized lightness and chroma percentages beside the sliders. Click the percentage label to open a side-by-side Old/New comparison dialog with bidirectionally synced percentage and raw L/C inputs plus mouse-wheel nudging (chroma clamped to current gamut limit).
-- **Palette Mode Chroma Editor**: Click the percentage readout above the palette chroma bar to adjust `0–100%` chroma (scaled to max sRGB chroma `0.3214`).
-- **OKLCH / HEX Readout & Color History**: Live 4-decimal `L`, `C`, `H` readout with click-to-copy OKLCH / `Ctrl+Click` for HEX; `#` button opens a live input dialog with animated copy buttons; 12-slot color history bar with one-click clear.
-- **Themes & Localization**: Automatic light/dark theme adaptation, 9 interface languages, and bilingual `Manual.html`.
+- **Multiple Picker Modes**: Switch freely between triangle, square, and circle picker areas, plus a 16-column traditional-hue palette mode. Your current color stays in sync when switching modes.
+- **Color Harmony Tools**: Built-in monochromatic, complementary, and analogous harmony guides with quick circular swatches below FG/BG (left-click to swap temporarily, right-click to apply directly).
+- **Precision Lightness & Chroma Sliders**: Live percentage readouts beside each slider with smooth mouse-wheel fine tuning. Click any percentage to open a before/after comparison editor.
+- **Easy Color Copy & Input**: Live OKLCH readout with one-click copy (`Ctrl+Click` to copy HEX). Click the `#` button in the corner to enter or paste OKLCH / HEX color codes directly.
+- **Color History**: 12-slot history bar for quick access to recent colors, complete with a one-click clear button.
+- **Theme & Language Support**: Automatically matches Krita's light or dark theme and supports 9 languages:
+  - Simplified Chinese, Traditional Chinese, English, Japanese, Korean, Spanish, French, German, Portuguese
 
 ### Installation
 1. Download the latest `kritapykrita_oklab_color_picker.zip` from **Releases**.

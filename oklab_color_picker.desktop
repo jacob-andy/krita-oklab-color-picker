@@ -1,0 +1,24 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=Krita/PythonPlugin
+X-KDE-Library=oklab_color_picker
+X-Python-2-Compatible=false
+X-Krita-Manual=Manual.html
+Name=OKLAB Color Picker
+Name[zh_CN]=OKLAB 拾色器
+Name[zh_TW]=OKLAB 拾色器
+Name[ja]=OKLAB カラーピッカー
+Name[ko]=OKLAB 컬러 피커
+Name[es]=Selector de color OKLAB
+Name[fr]=Sélecteur de couleur OKLAB
+Name[de]=OKLAB-Farbwähler
+Name[pt]=Seletor de cores OKLAB
+Comment=Perceptually uniform OKLAB color picker with hue ring, switchable triangle/square/circle value area, FG/BG swatches, and 12-slot color history.
+Comment[zh_CN]=基于感知均匀 OKLAB 色彩空间的拾色器，支持外圈色相环、三角形/方形/圆形明度区切换、前景色/背景色控制与12格色彩历史条。
+Comment[zh_TW]=基於感知均勻 OKLAB 色彩空間的拾色器，支援外圈色相環、三角形/方形/圓形明度區切換、前景/背景色控制與12格色彩歷史條。
+Comment[ja]=知覚的に均一な OKLAB 色空間ベースのカラーピッカー。色相リング、三角形/正方形/円形の明度エリア切替、描画色/背景色、12スロット履歴に対応。
+Comment[ko]=지각적으로 균일한 OKLAB 색 공간 기반 컬러 피커입니다. 색상 링, 삼각형/사각형/원형 명도 영역 전환, 전경/배경색 및 12칸 색상 기록을 지원합니다.
+Comment[es]=Selector de color OKLAB perceptualmente uniforme con anillo de tono, área de valor intercambiable (triángulo/cuadrado/círculo), muestras FG/BG e historial de 12 colores.
+Comment[fr]=Sélecteur de couleur OKLAB perceptuellement uniforme avec roue de teinte, zone de valeur (triangle/carré/cercle), premier/arrière-plan et historique de 12 couleurs.
+Comment[de]=Wahrnehmungsgleicher OKLAB-Farbwähler mit Farbtonring, umschaltbarem Dreieck/Quadrat/Kreis-Bereich, VG/HG-Feldern und 12-Feld-Farbverlauf.
+Comment[pt]=Seletor de cores OKLAB perceptualmente uniforme com anel de matiz, área alternável (triângulo/quadrado/círculo), amostras FG/BG e histórico de 12 cores.

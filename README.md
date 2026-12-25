@@ -9,6 +9,11 @@
 - **Compatibility / 适用版本**：Krita 6.0+（兼容 Krita 5.x）
 - **License / 协议**：[CC BY-NC-SA 4.0](https://www.google.com/search?q=https%3A%2F%2Fcreativecommons.org%2Flicenses%2Fby-nc-sa%2F4.0%2F)（免费分享，禁止商用 / Free for personal & non-commercial use）
 
+### 致谢与算法来源
+本插件的 **OKLab / OKLCH** 色彩空间转换矩阵与 **OKHSV** 拾色映射算法，基于 **Björn Ottosson** 公开的研究与实现（以纯 Python 独立实现，无第三方色彩库依赖）：
+- [A perceptual color space for image processing (Oklab)](https://bottosson.github.io/posts/oklab/)
+- [Two new color spaces for color picking (Okhsv and Okhsl)](https://bottosson.github.io/posts/colorpicker/)
+
 ---
 
 ## 主要功能
@@ -34,6 +39,11 @@
 3. 重启 Krita → **设置 → 配置 Krita → Python 插件管理器** 勾选启用，再次重启后在 **设置 → 面板** 中打开 **OKLAB 拾色器**。
 
 ---
+
+### Credits & References
+The **OKLab / OKLCH** color space conversion matrices and **OKHSV** color-picking math used in this plugin are implemented in pure Python based on the published work by **Björn Ottosson**:
+- [A perceptual color space for image processing (Oklab)](https://bottosson.github.io/posts/oklab/)
+- [Two new color spaces for color picking (Okhsv and Okhsl)](https://bottosson.github.io/posts/colorpicker/)
 
 ## Key Features
 

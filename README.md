@@ -7,7 +7,7 @@
 
 - **Author / 作者**：`@画画的小杰` · X: [@JaycoBob\_art](https://x.com/JaycoBob_art)
 - **Compatibility / 适用版本**：Krita 6.0+（兼容 Krita 5.x）
-- **License / 协议**：[CC BY-NC-SA 4.0](https://www.google.com/search?q=https%3A%2F%2Fcreativecommons.org%2Flicenses%2Fby-nc-sa%2F4.0%2F)（免费分享，禁止商用 / Free for personal & non-commercial use）
+- **License / 协议**：[GNU GPL v3.0](https://www.gnu.org/licenses/gpl-3.0.html)
 
 ### 致谢与算法来源
 本插件的 **OKLab / OKLCH** 色彩空间转换矩阵与 **OKHSV** 拾色映射算法，基于 **Björn Ottosson** 公开的研究与实现（以纯 Python 独立实现，无第三方色彩库依赖）：
@@ -69,5 +69,10 @@ The **OKLab / OKLCH** color space conversion matrices and **OKHSV** color-pickin
 
 ## License
 
-本插件基于 **CC BY-NC-SA 4.0** 协议发布，可免费使用、修改与分享，**禁止任何形式的商业用途**。  
-Licensed under [CC BY-NC-SA 4.0](https://www.google.com/search?q=https%3A%2F%2Fcreativecommons.org%2Flicenses%2Fby-nc-sa%2F4.0%2F) — attribution required, free to share and adapt, **non-commercial use only**.
+本插件采用 [GNU GPL v3.0](https://www.gnu.org/licenses/gpl-3.0.html) 协议开源。
+
+本插件完全免费分享使用，但请勿打包收费转售此插件，使用本插件创作的任何美术作品、商稿及周边商品均可自由商用。
+
+This plugin is licensed under [GNU GPL v3.0](https://www.gnu.org/licenses/gpl-3.0.html).
+
+It is completely free to share and use—please do not repackage and resell this plugin for profit. Any artwork, commissions, or merchandise created using this plugin may be used freely for commercial purposes.
